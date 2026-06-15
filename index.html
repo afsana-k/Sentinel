@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sentinel AI - Enterprise Deepfake Detection Platform</title>
+    <meta name="description" content="Enterprise-grade AI cybersecurity platform for deepfake detection, phishing analysis, and voice clone forensics." />
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <!-- Google Fonts - Clean & Professional -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+    <!-- TensorFlow.js CDN - No installation needed -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.15.0/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.1/dist/mobilenet.min.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script><script>
+  // Simple global theme video changer
+  (function() {
+    const videoSources = {
+      blue: '/videos/blue-scanner.mp4',
+      dark: '/videos/dark-scanner.mp4',
+      green: '/videos/green-scanner.mp4',
+      red: '/videos/red-scanner.mp4',
+      light: '/videos/light-scanner.mp4'
+    };
+    
+    function updateVideoSource() {
+      const theme = document.documentElement.getAttribute('data-theme') || 'dark';
+      const videoSrc = videoSources[theme] || videoSources.dark;
+      const videos = document.querySelectorAll('.video-background');
+      videos.forEach(video => {
+        if (video.src !== window.location.origin + videoSrc) {
+          video.src = videoSrc;
+          video.load();
+          video.play();
+        }
+      });
+    }
+    
+    // Watch for theme changes
+    const observer = new MutationObserver(() => {
+      updateVideoSource();
+    });
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    
+    // Initial update
+    document.addEventListener('DOMContentLoaded', updateVideoSource);
+  })();
+</script>
+  </body>
+</html>
