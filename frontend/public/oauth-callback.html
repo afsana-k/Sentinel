@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Sentinel AI · connecting your mailbox</title>
+  <meta name="referrer" content="no-referrer" />
+</head>
+<body style="font-family: system-ui, sans-serif; background:#0b1220; color:#e6edf6; display:flex; align-items:center; justify-content:center; height:100vh; margin:0;">
+  <p>Connecting your mailbox… this window will close by itself.</p>
+  <script>
+    // Hands the sign-in result back to the Sentinel tab that opened this window (same site only), then closes.
+    (function () {
+      if (window.opener) {
+        window.opener.postMessage(
+          { type: 'sentinel-oauth', search: location.search, hash: location.hash },
+          location.origin
+        );
+      }
+      history.replaceState(null, '', location.pathname); // drop the code/token from the address bar
+      setTimeout(function () { window.close(); }, 300);
+    })();
+  </script>
+</body>
+</html>

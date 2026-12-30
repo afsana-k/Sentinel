@@ -1,0 +1,319 @@
+{
+ "video01": {
+  "score": 5,
+  "reasons": [
+   "The video shows natural movement and consistent environments across all frames.",
+   "People in the background maintain realistic behavior, poses, and interactions.",
+   "There are no visible AI artifacts or unnatural deformations."
+  ]
+ },
+ "video02": {
+  "score": 10,
+  "reasons": [
+   "The person's facial features and clothing patterns remain completely consistent across all frames without warping.",
+   "Text and graphics on the t-shirt stay stable and correctly formed.",
+   "Natural motion and hand gestures flow realistically between frames."
+  ]
+ },
+ "video03": {
+  "score": 10,
+  "reasons": [
+   "The video maintains consistent lighting, textures, and object placement across all frames.",
+   "Text on the display boards and the AFN Bahrain logo remain sharp, steady, and correctly spelled throughout.",
+   "Human features and movements appear natural and consistent with genuine video footage."
+  ]
+ },
+ "video04": {
+  "score": 5,
+  "reasons": [
+   "The dog and the surrounding paving stones remain consistently shaped and positioned across all frames with natural shifts typical of a handheld camera.",
+   "The leash and harness maintain correct structural continuity and physics as the dog moves slightly.",
+   "There are no typical AI warping artifacts or unnatural morphing in the fur, background, or lighting."
+  ]
+ },
+ "video05": {
+  "score": 10,
+  "reasons": [
+   "The soldiers' uniforms, equipment, and environment remain consistent across the sequence.",
+   "Movement and reflections in the storefront glass appear natural and physically plausible.",
+   "The footage shows the normal camera motion and flaws typical of real-world video."
+  ]
+ },
+ "video06": {
+  "score": 0,
+  "reasons": [
+   "The footage shows continuous, real-world camera motion and natural lighting changes.",
+   "Details on the vehicle, clothing, and background environment remain consistent across frames.",
+   "There are no noticeable artifacts or distortions typically associated with AI video generation."
+  ]
+ },
+ "video07": {
+  "score": 0,
+  "reasons": [
+   "Dashcam interface overlay showing realistic date and time format",
+   "Natural motion blur and perspective changes consistent with real dashcam footage",
+   "Consistent tracking of road geometry and surrounding environment across sequential frames"
+  ]
+ },
+ "video08": {
+  "score": 95,
+  "reasons": [
+   "The speaker's face and features shift noticeably between frames.",
+   "Background elements and audience members display inconsistent details.",
+   "The overall lighting and flag positions show unnatural blending."
+  ]
+ },
+ "video09": {
+  "score": 10,
+  "reasons": [
+   "The video shows natural movement, realistic lighting, and consistency across all frames typical of live action footage.",
+   "The uniform patches, facial features, and background elements remain coherent and stable without typical AI morphing artifacts."
+  ]
+ },
+ "video10": {
+  "score": 10,
+  "reasons": [
+   "The sequence of frames shows natural movement of a person walking up to and attempting to open a car door in a parking garage.",
+   "Details such as lighting, reflections on the vehicles, and pillar structures remain consistent across the sequence.",
+   "The camera angle and timestamp overlay are stable, characteristic of standard security camera footage."
+  ]
+ },
+ "video11": {
+  "score": 10,
+  "reasons": [
+   "The bird moves naturally between frames in a physical bird feeder.",
+   "The reflections and lighting on the plastic bottle are consistent with real video footage.",
+   "There are no typical AI-generated distortion artifacts across the sequence."
+  ]
+ },
+ "video12": {
+  "score": 0,
+  "reasons": [
+   "The video shows natural footage of shallow water and sand with a person entering the frame.",
+   "The shadow of the person naturally scales and moves across the rippled water surface as they walk.",
+   "The movement of the water, reflections, and lighting are completely consistent across all frames."
+  ]
+ },
+ "video13": {
+  "score": 95,
+  "reasons": [
+   "People suddenly appear and change positions across the frames",
+   "Inconsistent presence of individuals on the left and right sides",
+   "Movement patterns do not match continuous real camera footage"
+  ]
+ },
+ "video14": {
+  "score": 0,
+  "reasons": [
+   "The sequence shows consistent, natural motion between frames without any AI morphing artifacts.",
+   "The smoke and water spray behave realistically across the video frames.",
+   "Text and structural details of the buildings and equipment remain stable and correct throughout."
+  ]
+ },
+ "video15": {
+  "score": 10,
+  "reasons": [
+   "The video exhibits consistent and natural motion typical of actual event footage.",
+   "Text overlays like the HUMPHREYS logo remain sharp and completely stable across frames.",
+   "Faces, clothing details, and uniform badges maintain structural continuity from shot to shot."
+  ]
+ },
+ "video16": {
+  "score": 0,
+  "reasons": [
+   "The sequence shows consistent natural details and lighting typical of real-world video footage.",
+   "The person's hair and movement appear completely natural across frames without morphing.",
+   "Water ripples and reflections behave realistically with no artifacts."
+  ]
+ },
+ "video17": {
+  "score": 10,
+  "reasons": [
+   "The frames show consistent objects, people, and classroom settings across consecutive captures.",
+   "The text overlays and English subtitles remain stable and properly formatted.",
+   "Natural motion blur and camera perspective match typical documentary footage rather than AI generation artifacts."
+  ]
+ },
+ "video18": {
+  "score": 10,
+  "reasons": [
+   "The person and the rocks stay very consistent across frames with no weird morphing.",
+   "The lighting and sunset glow look completely natural without AI artifacts.",
+   "The camera motion and subtle shifts between frames look like standard video footage."
+  ]
+ },
+ "video19": {
+  "score": 10,
+  "reasons": [
+   "The soldiers' uniforms, insignia, and background elements remain consistent throughout the sequence.",
+   "The text labels and ranks shown on screen are clear and realistic.",
+   "The video displays natural motion, camera movement, and realistic hand gestures without common AI distortion artifacts."
+  ]
+ },
+ "video20": {
+  "score": 95,
+  "reasons": [
+   "Text on placards changes and becomes garbled between frames.",
+   "Faces and features of demonstrators morph across frames.",
+   "Motion and perspective shift erratically, typical of generative AI video."
+  ]
+ },
+ "video21": {
+  "score": 10,
+  "reasons": [
+   "The soldiers' uniforms, equipment, and faces remain consistent across the sequence.",
+   "The background structures, fence, and trees maintain natural continuity.",
+   "The camera motion and lighting behavior are consistent with real-world handheld footage."
+  ]
+ },
+ "video22": {
+  "score": 10,
+  "reasons": [
+   "The video shows natural highway footage with standard dashboard camera perspective and motion.",
+   "License plate text and vehicle details remain consistent across frames.",
+   "Reflections and shadows behave naturally in daylight."
+  ]
+ },
+ "video23": {
+  "score": 90,
+  "reasons": [
+   "The snow-covered pine needles and background lights remain completely static across consecutive frames.",
+   "The sequence resembles a single still image with artificial camera panning rather than natural live-action video footage."
+  ]
+ },
+ "video24": {
+  "score": 0,
+  "reasons": [
+   "Timestamp and GPS coordinates overlay on the bottom left corner remain consistent and standard for dashcams.",
+   "Natural motion and correct perspective changes of the water tanker truck crossing the intersection.",
+   "Consistent environment, road signs, and foliage throughout the consecutive sequence frames."
+  ]
+ },
+ "video25": {
+  "score": 90,
+  "reasons": [
+   "The movement of the flames across the frames is physically unnatural and fluid like video-generation artifacts.",
+   "Smoke appears and disappears inconsistently between consecutive frames.",
+   "The background elements and wooden bench show slight morphing distortions."
+  ]
+ },
+ "video26": {
+  "score": 0,
+  "reasons": [
+   "The sequence shows consistent people, clothing, and background banners across multiple frames, characteristic of real video footage.",
+   "Text on the promotional sign in the background remains stable and legible without AI text distortion artifacts.",
+   "Natural lighting, realistic shadows, and standard camera movement match authentic outdoor event recordings."
+  ]
+ },
+ "video27": {
+  "score": 10,
+  "reasons": [
+   "The camera motion is smooth and natural across the frames",
+   "Objects and flower arrangements remain consistent without morphing",
+   "Reflections and lighting behave realistically"
+  ]
+ },
+ "video28": {
+  "score": 0,
+  "reasons": [
+   "The frames show realistic motion climbing up an escalator and walking through a real subway station.",
+   "Text on station signs and the local map remains consistent and readable across multiple angles.",
+   "Camera perspective and lighting shifts naturally like standard mobile video footage."
+  ]
+ },
+ "video29": {
+  "score": 10,
+  "reasons": [
+   "The video shows a sequence of elephant sculptures along a street with consistent objects and lighting across frames.",
+   "The background traffic, pedestrians, and surrounding environment move and behave naturally as captured by a real camera.",
+   "There are no typical AI-generation warping artifacts or morphing details in the elephant statues between frames."
+  ]
+ },
+ "video30": {
+  "score": 10,
+  "reasons": [
+   "The frames show consistent details and normal camera movement typical of actual video footage.",
+   "People and equipment maintain logical structure across the sequence.",
+   "There are no characteristic AI distortion artifacts or morphing objects visible."
+  ]
+ },
+ "video31": {
+  "score": 90,
+  "reasons": [
+   "The person walking forward morphs slightly in posture and proportions between frames.",
+   "The background elements near the tent shift unpredictably across the sequence.",
+   "The movement style and lighting consistency match typical text-to-video AI generation artifacts."
+  ]
+ },
+ "video32": {
+  "score": 10,
+  "reasons": [
+   "The video shows a steady news broadcast with consistent elements, proper Russian news graphics, and stable television subtitles across frames.",
+   "The details on military uniforms, badges, and face masks remain consistent, showing typical characteristics of real broadcast footage rather than AI generation artifacts."
+  ]
+ },
+ "video33": {
+  "score": 10,
+  "reasons": [
+   "The 6 video frames show smooth camera panning over a static landscape with consistent lighting.",
+   "Statues, fountains, and trees remain completely stable and coherent without morphing or disappearing.",
+   "Reflections and stone textures maintain realistic continuity across the sequence."
+  ]
+ },
+ "video34": {
+  "score": 10,
+  "reasons": [
+   "The video shows realistic temporal consistency in characters, clothing, and environment across frames.",
+   "The movement of individuals wading through water and tactical positioning look physically natural.",
+   "There are no typical AI artifacts such as morphing elements or distorted anatomical features."
+  ]
+ },
+ "video35": {
+  "score": 10,
+  "reasons": [
+   "The person's facial features and clothing remain consistent across all frames.",
+   "Movement and lighting transitions appear completely natural with realistic shadows.",
+   "The video lacks common AI artifacts such as morphing details or erratic jitter."
+  ]
+ },
+ "video36": {
+  "score": 0,
+  "reasons": [
+   "The frames show real video footage of the famous kinetic sculpture Pegasus in Prague.",
+   "Objects and architectural details remain completely consistent across all sequential frames.",
+   "The movement of the mechanical sculpture follows realistic physical laws and mechanical dynamics."
+  ]
+ },
+ "video37": {
+  "score": 10,
+  "reasons": [
+   "The video shows natural variations between frames typical of real camera footage.",
+   "The physical objects such as birds and power lines maintain consistent details and positions.",
+   "There are no typical AI-generated distortion artifacts or morphing effects."
+  ]
+ },
+ "video38": {
+  "score": 10,
+  "reasons": [
+   "The sequence of frames shows a continuous physical progression of moving clouds and city lights over time.",
+   "Buildings and urban structures remain consistent and stable across all consecutive shots.",
+   "Natural lighting and cloud formations behave according to real-world physics."
+  ]
+ },
+ "video39": {
+  "score": 10,
+  "reasons": [
+   "The video shows realistic human movement and natural hand placements while workers handle construction materials.",
+   "Text overlays remain consistent and clear across sequential frames.",
+   "Physical details such as lighting, shadows, and textures reflect authentic video footage without typical AI generation artifacts."
+  ]
+ },
+ "video40": {
+  "score": 10,
+  "reasons": [
+   "The excavator and the surrounding pile of gravel maintain consistent structure and details across consecutive frames.",
+   "The movement of the excavator arm and the displacement of gravel particles look natural and follow physical laws.",
+   "The camera angle and background remain realistic, lacking typical AI generation glitches."
+  ]
+ }
+}

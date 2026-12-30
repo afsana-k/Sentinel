@@ -1,0 +1,61 @@
+# ---- keys and passwords: never upload ----
+.env
+.env.*
+!.env.example
+backend/secrets/
+*.key
+*.pem
+
+# ---- people's private files ----
+backend/evidence/
+backend/uploads/
+backend/temp/
+voice_samples/
+voice_test_blind/
+training_images/
+training_videos/
+real_frames/
+model-server/training/face_crops/
+model-server/training/*.zip
+fake_frames/
+real_frames.zip
+fake_frames.zip
+/*.png
+/*.mp4
+
+# ---- made automatically or downloaded again ----
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.log
+class-demo/
+# same files as frontend/public/videos
+/videos/
+model-server/sightengine_cache.json*
+model-server/training/url_data/
+
+# ---- too big for GitHub (100 MB per file) ----
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# ---- old copies ----
+*.backup
+*.backup-*
+*.undone-*
+
+# pictures of people from the video tests
+model-server/gemini-test/pictures/
+model-server/training/results/cache/
+
+# very large videos and the old upload helper
+frontend/public/videos/blue-scanner.mp4
+frontend/public/videos/green-scanner.mp4
+frontend/public/videos/red-scanner.mp4
+/upload-to-github.bat
+
+# report and explainer video: kept on this computer
+/report/

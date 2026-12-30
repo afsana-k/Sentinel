@@ -1,0 +1,140 @@
+{
+  "base_model": "dima806/deepfake_vs_real_image_detection",
+  "labels": {
+    "0": "Real",
+    "1": "Fake"
+  },
+  "thresholds": {
+    "video": 0.43,
+    "image": 0.336
+  },
+  "test_results": {
+    "before (dima806/deepfake_vs_real_image_detection)": {
+      "videos@0.5": {
+        "acc": 0.55,
+        "auc": 0.715,
+        "real_ok": 0.7,
+        "fake_ok": 0.4
+      },
+      "videos@thr": {
+        "acc": 0.55,
+        "auc": 0.715,
+        "real_ok": 0.65,
+        "fake_ok": 0.45
+      },
+      "images@0.5": {
+        "acc": 0.8115,
+        "auc": 0.973141,
+        "real_ok": 0.633,
+        "fake_ok": 0.99
+      },
+      "images@thr": {
+        "acc": 0.795,
+        "auc": 0.973141,
+        "real_ok": 0.598,
+        "fake_ok": 0.992
+      }
+    },
+    "after (sentinel-deepfake-vit-v3)": {
+      "videos@0.5": {
+        "acc": 0.95,
+        "auc": 0.9625,
+        "real_ok": 0.9,
+        "fake_ok": 1.0
+      },
+      "videos@thr": {
+        "acc": 0.925,
+        "auc": 0.9625,
+        "real_ok": 0.85,
+        "fake_ok": 1.0
+      },
+      "images@0.5": {
+        "acc": 0.936,
+        "auc": 0.9853,
+        "real_ok": 0.892,
+        "fake_ok": 0.98
+      },
+      "images@thr": {
+        "acc": 0.9285,
+        "auc": 0.9853,
+        "real_ok": 0.874,
+        "fake_ok": 0.983
+      }
+    }
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.2607579828521117,
+      "val_video": {
+        "acc": 0.9772727272727273,
+        "auc": 0.9752066115702479,
+        "real_ok": 0.9090909090909091,
+        "fake_ok": 1.0
+      },
+      "val_image": {
+        "acc": 0.9755,
+        "auc": 0.9951889999999999,
+        "real_ok": 0.971,
+        "fake_ok": 0.98
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 0.17955864426976204,
+      "val_video": {
+        "acc": 1.0,
+        "auc": 1.0,
+        "real_ok": 1.0,
+        "fake_ok": 1.0
+      },
+      "val_image": {
+        "acc": 0.978,
+        "auc": 0.9963935,
+        "real_ok": 0.976,
+        "fake_ok": 0.98
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 0.15845166154636223,
+      "val_video": {
+        "acc": 0.9772727272727273,
+        "auc": 1.0,
+        "real_ok": 0.9090909090909091,
+        "fake_ok": 1.0
+      },
+      "val_image": {
+        "acc": 0.9785,
+        "auc": 0.9969850000000001,
+        "real_ok": 0.976,
+        "fake_ok": 0.981
+      }
+    },
+    {
+      "epoch": 4,
+      "loss": 0.14600140563204,
+      "val_video": {
+        "acc": 1.0,
+        "auc": 1.0,
+        "real_ok": 1.0,
+        "fake_ok": 1.0
+      },
+      "val_image": {
+        "acc": 0.9805,
+        "auc": 0.9970735,
+        "real_ok": 0.983,
+        "fake_ok": 0.978
+      }
+    }
+  ],
+  "data": {
+    "train_videos": 289,
+    "val_videos": 44,
+    "test_videos": 40,
+    "train_images": 30000,
+    "val_images": 2000,
+    "test_images": 2000
+  },
+  "trained": "2026-12-18 23:26"
+}

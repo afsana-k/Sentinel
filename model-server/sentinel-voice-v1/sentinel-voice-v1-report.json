@@ -1,0 +1,49 @@
+{
+ "model": "Sentinel voice v1",
+ "trained": "2026-12-22 on Google Colab T4",
+ "how_to_score": "XLS-R hidden layers 6/12/18/24 mean-pooled over time (16 kHz, middle 6 s) -> p = sigmoid(features @ w + b)",
+ "data": "garystafford/deepfake-audio-detection (CC-BY-4.0), LibriSpeech test-clean (CC-BY-4.0), clones made with Chatterbox (MIT) and F5-TTS (weights CC-BY-NC-4.0); each clip also as a phone/WhatsApp-quality copy",
+ "unseen_voices_clean": {
+  "sentinel_v1": "real right 95.7%, real called AI 3.1%, AI caught 97.1%",
+  "current_model": "real right 86.4%, real called AI 8.4%, AI caught 60.3%"
+ },
+ "unseen_voices_phone": {
+  "sentinel_v1": "real right 93.8%, real called AI 4.8%, AI caught 96.2%",
+  "current_model": "real right 74.3%, real called AI 19.0%, AI caught 60.3%"
+ },
+ "unseen_tool_caught": {
+  "chatterbox": [
+   59.4,
+   48.4
+  ],
+  "f5tts": [
+   74.4,
+   14.7
+  ],
+  "elevenlabs": [
+   76.6,
+   45.4
+  ],
+  "kokoro": [
+   100.0,
+   47.8
+  ],
+  "hume": [
+   99.1,
+   69.8
+  ],
+  "luvvoice": [
+   100.0,
+   84.6
+  ],
+  "polly": [
+   100.0,
+   74.6
+  ],
+  "speechify": [
+   100.0,
+   82.5
+  ]
+ },
+ "note_unseen_tool_caught": "[Sentinel v1 %, current model %] when that tool was left out of training"
+}

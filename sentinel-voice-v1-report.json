@@ -1,0 +1,34 @@
+{
+ "unseen_tool": {
+  "el": {
+   "sentinel_caught": 80.6,
+   "current_caught": 45.4
+  },
+  "hg": {
+   "sentinel_caught": 99.3,
+   "current_caught": 47.8
+  },
+  "hu": {
+   "sentinel_caught": 99.1,
+   "current_caught": 69.8
+  },
+  "lv": {
+   "sentinel_caught": 100.0,
+   "current_caught": 84.6
+  },
+  "po": {
+   "sentinel_caught": 100.0,
+   "current_caught": 74.6
+  },
+  "sp": {
+   "sentinel_caught": 100.0,
+   "current_caught": 82.5
+  }
+ },
+ "unseen_voices_clean": "v1                     real right  97.1% | real called AI  2.0% | AI caught  97.4% | uncertain  0.8%",
+ "unseen_voices_phone": "v1                     real right  96.4% | real called AI  2.5% | AI caught  97.0% | uncertain  0.9%",
+ "current_clean": "current                real right  86.4% | real called AI  8.4% | AI caught  71.7% | uncertain  7.2%",
+ "current_phone": "current                real right  74.3% | real called AI 19.0% | AI caught  68.5% | uncertain  7.6%",
+ "your_test": [],
+ "train_clips": 5732
+}

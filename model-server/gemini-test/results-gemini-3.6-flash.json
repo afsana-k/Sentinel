@@ -1,0 +1,55 @@
+{
+ "video01": {
+  "score": 25,
+  "reasons": [
+   "Consistent facial features, clothing, and background artwork across all frames.",
+   "Natural motion blur, crowd interactions, and camera movement characteristic of real handheld video."
+  ]
+ },
+ "video02": {
+  "score": 32,
+  "reasons": [
+   "Consistent T-shirt graphic and jacket details across frames.",
+   "Natural hand gestures and facial movements throughout sequence.",
+   "Stable background geometry and realistic lighting reflections."
+  ]
+ },
+ "video03": {
+  "score": 25,
+  "reasons": [
+   "Consistent text, logos, badges, and uniforms across all frames.",
+   "Natural camera movement and realistic physical handling of stuffed toys.",
+   "Stable facial features, anatomy, and background elements without temporal distortion."
+  ]
+ },
+ "video04": {
+  "score": 25,
+  "reasons": [
+   "Dog markings, leash, and harness remain consistent throughout the sequence.",
+   "Pavement grid, shadows, and natural movement match real video footage."
+  ]
+ },
+ "video05": {
+  "score": 25,
+  "reasons": [
+   "Consistent clothing patterns and tactical gear across frames.",
+   "Realistic glass reflections and natural camera movement.",
+   "No temporal distortion in limbs or background elements."
+  ]
+ },
+ "video06": {
+  "score": 28,
+  "reasons": [
+   "Consistent logos and equipment text across frames.",
+   "Realistic camera cut and natural vehicle motion across terrain."
+  ]
+ },
+ "video08": {
+  "score": 75,
+  "reasons": [
+   "Flags in the background unnaturally morph and change shape across frames",
+   "Background crowd members exhibit distorted facial features and unstable details",
+   "Hand gestures show subtle morphing and unnatural movement"
+  ]
+ }
+}
